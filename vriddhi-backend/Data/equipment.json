@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Tractor", "icon_url": "/static/icons/tractor.png", "cost": 600000 },
+  { "id": 2, "name": "Rotavator", "icon_url": "/static/icons/rotavator.png", "cost": 85000 },
+  { "id": 3, "name": "Seed Drill", "icon_url": "/static/icons/seed_drill.png", "cost": 70000 },
+  { "id": 4, "name": "Sprayer", "icon_url": "/static/icons/sprayer.png", "cost": 25000 },
+  { "id": 5, "name": "Water Pump", "icon_url": "/static/icons/water_pump.png", "cost": 40000 },
+  { "id": 6, "name": "Harvester", "icon_url": "/static/icons/harvester.png", "cost": 900000 },
+  { "id": 7, "name": "Plough", "icon_url": "/static/icons/plough.png", "cost": 30000 },
+  { "id": 8, "name": "Drip Irrigation Kit", "icon_url": "/static/icons/drip.png", "cost": 50000 },
+  { "id": 9, "name": "Soil Testing Kit", "icon_url": "/static/icons/soil_test.png", "cost": 15000 },
+  { "id": 10, "name": "Weeder", "icon_url": "/static/icons/weeder.png", "cost": 20000 }
+]

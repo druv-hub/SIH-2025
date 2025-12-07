@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "expert_id": 1,
+    "sender": "user",
+    "user_name": "Ankit",
+    "message": "Meri wheat crop pe yellow spots aa rahe hain",
+    "timestamp": 1764969682
+  },
+  {
+    "id": 2,
+    "expert_id": 1,
+    "sender": "expert",
+    "expert_name": "Dr. Ramesh Kumar",
+    "message": "Thanks Ankit, I’ve received your message. Based on your issue, please share clear photos of the affected crops and recent fertilizer or pesticide usage. This will help me guide you better. (Auto-response for demo)",
+    "timestamp": 1764969685
+  }
+]

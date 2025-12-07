@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "farm_id": 1,
+    "crop_type": "Wheat",
+    "quantity": 50.0,
+    "unit": "quintal",
+    "market_rate": 2400.0,
+    "revenue": 120000.0,
+    "platform_fee": 12000.0,
+    "estimated_profit": 108000.0
+  },
+  {
+    "id": 2,
+    "farm_id": 7,
+    "crop_type": "Wheat",
+    "quantity": 400.0,
+    "unit": "quintal",
+    "market_rate": 3000.0,
+    "revenue": 1200000.0,
+    "platform_fee": 120000.0,
+    "estimated_profit": 1080000.0
+  },
+  {
+    "id": 3,
+    "farm_id": 3,
+    "crop_type": "Wheat",
+    "quantity": 100.0,
+    "unit": "quintal",
+    "market_rate": 3000.0,
+    "revenue": 300000.0,
+    "platform_fee": 30000.0,
+    "estimated_profit": 270000.0
+  },
+  {
+    "id": 4,
+    "farm_id": 4,
+    "crop_type": "Wheat",
+    "quantity": 40.0,
+    "unit": "quintal",
+    "market_rate": 200.0,
+    "revenue": 8000.0,
+    "platform_fee": 80.0,
+    "estimated_profit": 7920.0
+  }
+]

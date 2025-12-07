@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ramesh Kumar",
+    "category": "Soil Health",
+    "photo": "/static/experts/ramesh.png",
+    "description": "Specialist in soil testing and fertility management."
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "category": "Crop Planning",
+    "photo": "/static/experts/priya.png",
+    "description": "Helps farmers choose best crops according to region and season."
+  },
+  {
+    "id": 3,
+    "name": "Amit Verma",
+    "category": "Irrigation",
+    "photo": "/static/experts/amit.png",
+    "description": "Expert in drip and sprinkler irrigation systems."
+  },
+  {
+    "id": 4,
+    "name": "Neha Sharma",
+    "category": "Organic Farming",
+    "photo": "/static/experts/neha.png",
+    "description": "Guides on organic fertilizers and pesticide-free farming."
+  },
+  {
+    "id": 5,
+    "name": "Rahul Patil",
+    "category": "Farm Machinery",
+    "photo": "/static/experts/rahul.png",
+    "description": "Advises on selection and maintenance of farm equipment."
+  },
+  {
+    "id": 6,
+    "name": "Sunita Devi",
+    "category": "Dairy Management",
+    "photo": "/static/experts/sunita.png",
+    "description": "Helps in cattle health, feed planning and milk yield improvement."
+  },
+  {
+    "id": 7,
+    "name": "Imran Khan",
+    "category": "Pest Control",
+    "photo": "/static/experts/imran.png",
+    "description": "Specialist in integrated pest management (IPM)."
+  },
+  {
+    "id": 8,
+    "name": "Kavya Iyer",
+    "category": "Farm Finance",
+    "photo": "/static/experts/kavya.png",
+    "description": "Guides on cost optimization and government schemes."
+  }
+]

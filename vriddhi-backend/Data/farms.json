@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Green Valley Farm",
+    "location": "Ludhiana, Punjab",
+    "soil": "Loamy",
+    "size": 12.5,
+    "crops": [
+      "Wheat",
+      "Rice"
+    ],
+    "equipment": [
+      1,
+      2,
+      3
+    ],
+    "animals": [
+      "Cow",
+      "Buffalo"
+    ],
+    "costs": {
+      "seeds": 50000,
+      "fertilizer": 30000,
+      "labor": 80000,
+      "maintenance": 20000
+    }
+  },
+  {
+    "id": 2,
+    "name": "Sunrise Organic Farm",
+    "location": "Nashik, Maharashtra",
+    "soil": "Red",
+    "size": 8.0,
+    "crops": [
+      "Grapes",
+      "Tomato"
+    ],
+    "equipment": [
+      2,
+      4,
+      5
+    ],
+    "animals": [
+      "Goat"
+    ],
+    "costs": {
+      "seeds": 30000,
+      "fertilizer": 20000,
+      "labor": 60000,
+      "maintenance": 15000
+    }
+  },
+  {
+    "id": 3,
+    "name": "Birju",
+    "location": "Chandigarh, Punjab",
+    "soil": "alluvial",
+    "size": 37.0,
+    "crops": [
+      "Wheat"
+    ],
+    "equipment": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10
+    ],
+    "animals": {
+      "Cow": 12,
+      "Goat": 6,
+      "Poultry": 24
+    },
+    "costs": {
+      "labor": 1369000,
+      "seeds": 74000,
+      "equipment": 84000,
+      "animals": 5000
+    }
+  },
+  {
+    "id": 4,
+    "name": "Khet #19",
+    "location": "Chandigarh, Punjab",
+    "soil": "alluvial",
+    "size": 27.0,
+    "crops": [
+      "Wheat"
+    ],
+    "equipment": [
+      1,
+      2,
+      3,
+      5,
+      7
+    ],
+    "animals": {
+      "Cow": 7,
+      "Goat": 4,
+      "Poultry": 12
+    },
+    "costs": {
+      "labor": 729000,
+      "seeds": 54000,
+      "equipment": 82500,
+      "animals": 5000
+    }
+  }
+]
