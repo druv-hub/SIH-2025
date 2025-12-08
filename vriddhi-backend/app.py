@@ -554,6 +554,11 @@ def handle_500(e):
 
 # -------- Routes --------
 
+@app.route("/", methods=["GET"])
+def root():
+    return jsonify({"message": "Welcome to the Vriddhi Backend API!"})
+
+
 @app.route("/api/weather", methods=["GET"])
 def weather_api():
     try:
@@ -1326,5 +1331,5 @@ def calculate_costs():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
-
+    # For local development:
+    app.run(debug=True, port=5000)

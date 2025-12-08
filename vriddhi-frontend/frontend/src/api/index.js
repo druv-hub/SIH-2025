@@ -51,6 +51,9 @@ export const getExperts = (category = "") =>
 export const calculateCosts = (payload) =>
   api("/calculate-costs", { method: "POST", body: JSON.stringify(payload) });
 
+// ==== WEATHER ====
+export const getWeather = () => api("/weather");
+
 // ==== DASHBOARD ====
 export const getDashboardStats = () => api("/dashboard-stats");
 

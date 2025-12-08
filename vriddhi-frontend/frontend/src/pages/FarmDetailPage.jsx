@@ -9,7 +9,7 @@ import AnimalsTab from '../components/AnimalsTab';
 import Button from '../components/Button';
 import Input from '../components/Input';
 import ProduceSellingSection from '../components/ProduceSellingSection';
-import { getFarm } from "../api";
+import { getFarm, getWeather } from "../api";
 
 const FarmDetailPage = () => {
   const { t } = useTranslation();
@@ -39,9 +39,8 @@ const FarmDetailPage = () => {
         setEditedFarm(res.data);
 
         // 2️⃣ Fetch weather
-        const weatherRes = await fetch("http://localhost:5000/api/weather");
-        const weatherJson = await weatherRes.json();
-        setWeather(weatherJson.data);   // ⭐ store weather data
+        const weatherRes = await getWeather();
+        setWeather(weatherRes.data); // ⭐ store weather data
 
       } catch (err) {
         setError("Farm not found");
@@ -55,14 +54,16 @@ const FarmDetailPage = () => {
 
 
   // --- Fetch weather data ---
+  // This useEffect is now redundant since weather is fetched with the farm data.
+  // You can remove it to avoid a second API call.
+  /*
   React.useEffect(() => {
     async function loadWeather() {
       try {
-        const res = await fetch("http://localhost:5000/api/weather");
-        const json = await res.json();
+        const weatherRes = await getWeather();
 
-        if (json.status === "success") {
-          setWeather(json.data);
+        if (weatherRes.status === "success") {
+          setWeather(weatherRes.data);
         } else {
           setWeatherError("Failed to load weather");
         }
@@ -75,6 +76,7 @@ const FarmDetailPage = () => {
 
     loadWeather();
   }, []);
+  */
 
 
   // --- Render states ---
