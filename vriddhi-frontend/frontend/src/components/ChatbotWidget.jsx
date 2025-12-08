@@ -29,7 +29,7 @@ const ChatbotWidget = () => {
             fontFamily: 'Inter',
             radius: 4,
             feedbackEnabled: true,
-            footer: '[⚡ by Botpress](https://botpress.com/?from=webchat)',
+            footer: '[⚡ by Paradigms](https://botpress.com/?from=webchat)',
             additionalStylesheetUrl: 'https://files.bpcontent.cloud/2025/12/03/13/20251203134839-KSBR5WD9.css',
             allowFileUpload: true,
             storageLocation: 'sessionStorage',

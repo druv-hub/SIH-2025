@@ -158,7 +158,7 @@ const AddFarmPage = () => {
             <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-accent)] flex items-center justify-center">
               <Sprout className="w-6 h-6 text-white" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground">{t("add_farm.title")}</h1>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground">{t("add_farm.title")}</h1>
           </div>
           
           {/* Progress Bar */}
@@ -250,7 +250,7 @@ const AddFarmPage = () => {
                 ]}
               />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="flex items-center gap-2 text-sm font-medium text-foreground mb-2">
                   <Cloud size={14} />
@@ -282,7 +282,7 @@ const AddFarmPage = () => {
               </span>
             )}
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
             {equipmentList.map((item, index) => (
               <div key={item.id} className="animate-fade-in-up" style={{ animationDelay: `${0.1 * index}s` }}>
                 <EquipmentCard
@@ -333,7 +333,7 @@ const AddFarmPage = () => {
           </div>
 
           {/* Animal Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
             {getFilteredAnimals().map((animal, index) => {
               const count = animalCounts[animal.id] || 0;
               return (

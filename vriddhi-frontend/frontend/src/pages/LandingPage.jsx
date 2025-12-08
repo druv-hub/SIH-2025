@@ -9,7 +9,6 @@ import pmKisanLogo from '../assets/pm-kisan-logo.jpg';
 import ministryOfAgricultureLogo from '../assets/ministry-of-agriculture-logo.png';
 import GovtSchemes from '../components/GovtSchemes';
 
-
 const LandingPage = () => {
   const { t } = useTranslation();
   const [scrollY, setScrollY] = useState(0);
@@ -21,20 +20,17 @@ const LandingPage = () => {
   }, []);
 
   return (
-    <main className="overflow-hidden">
+    <main className="overflow-x-hidden">
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        {/* Gradient Background */}
+      <section className="relative min-h-screen flex items-center justify-center pt-24 pb-12 md:pt-0 md:pb-0">
         <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-primary)]/5 via-[var(--color-background)] to-[var(--color-accent)]/5 -z-10" />
-        
-        {/* Animated Circles */}
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/10 rounded-full blur-3xl animate-float" />
         <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-accent/10 rounded-full blur-3xl animate-float" style={{ animationDelay: "1s" }} />
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row items-center gap-12">
+          <div className="flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
             {/* Left Side: Text Content */}
-            <div className="w-full md:w-1/2 flex flex-col justify-center items-start animate-fade-in-up">
+            <div className="w-full md:w-1/2 flex flex-col justify-center items-center md:items-start text-center md:text-left animate-fade-in-up">
               <div className="inline-block mb-6 animate-fade-in-scale">
                 <div className="px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-sm font-medium text-primary flex items-center gap-2">
                   <Sparkles className="w-4 h-4" />
@@ -42,18 +38,18 @@ const LandingPage = () => {
                 </div>
               </div>
 
-              <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 leading-tight animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6 leading-tight animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
                 {t("landing.title")}
                 <br />
                 <span className="gradient-text">Real Results</span>
               </h1>
               
-              <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
                 {t("landing.subtitle")}
               </p>
               
               <Link to="/dashboard" className="animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
-                <button className="px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 hover:scale-105 flex items-center gap-2 group">
+                <button className="px-6 sm:px-8 py-3 sm:py-4 bg-primary text-primary-foreground font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 hover:scale-105 flex items-center gap-2 group">
                   {t("landing.launch_dashboard")}
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
@@ -61,10 +57,10 @@ const LandingPage = () => {
             </div>
 
             {/* Right Side: Image */}
-            <div className="w-full md:w-1/2 relative animate-fade-in-scale" style={{ animationDelay: "0.4s" }}>
+            <div className="w-full md:w-1/2 relative animate-fade-in-scale mt-12 md:mt-0" style={{ animationDelay: "0.4s" }}>
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border">
                 <div 
-                  className="h-[500px] md:h-[600px] bg-cover bg-center"
+                  className="h-[300px] sm:h-[400px] md:h-[600px] bg-cover bg-center"
                   style={{ 
                     backgroundImage: `url(${farmerImage})`,
                     transform: `translateY(${scrollY * 0.1}px)`
@@ -79,51 +75,33 @@ const LandingPage = () => {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 bg-muted/30 relative overflow-hidden">
+      <section className="py-16 sm:py-20 bg-muted/30 relative overflow-hidden">
         <div className="absolute top-1/2 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10" />
         
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-foreground">Powerful Features</h2>
-            <p className="text-lg text-muted-foreground">Everything you need to transform your farming operation</p>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-foreground">Powerful Features</h2>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">Everything you need to transform your farming operation</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Card 1: AI Crop Prediction */}
-            <div className="group relative p-8 bg-card rounded-xl border border-border hover:border-primary/30 transition-all duration-300 hover:shadow-xl animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-[var(--color-primary)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-lg bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-accent)] p-3 mb-4 relative z-10">
-                <Leaf size={28} className="text-white" />
+            {/* Feature Cards */}
+            {[ 
+              { icon: Leaf, title: t("landing.ai_crop_prediction"), desc: t("landing.ai_crop_description"), delay: "0.1s" },
+              { icon: Calculator, title: t("landing.smart_cost_calculator"), desc: t("landing.smart_cost_description"), delay: "0.2s" },
+              { icon: Users, title: t("landing.expert_connect"), desc: t("landing.expert_connect_description"), delay: "0.3s" }
+            ].map((feature, i) => (
+              <div key={i} className="group relative p-6 sm:p-8 bg-card rounded-xl border border-border hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 animate-fade-in-up" style={{ animationDelay: feature.delay }}>
+                <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-[var(--color-primary)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className={`inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-accent)] p-3 mb-4 relative z-10`}>
+                  <feature.icon size={i === 1 ? 24 : 28} className="text-white" />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold mb-3 relative z-10">{feature.title}</h3>
+                <p className="text-muted-foreground relative z-10 text-sm sm:text-base">
+                  {feature.desc}
+                </p>
               </div>
-              <h3 className="text-xl font-bold mb-3 relative z-10">{t("landing.ai_crop_prediction")}</h3>
-              <p className="text-muted-foreground relative z-10">
-                {t("landing.ai_crop_description")}
-              </p>
-            </div>
-
-            {/* Card 2: Smart Cost Calculator */}
-            <div className="group relative p-8 bg-card rounded-xl border border-border hover:border-primary/30 transition-all duration-300 hover:shadow-xl animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-[var(--color-primary)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-lg bg-gradient-to-br from-[var(--color-accent)] to-[var(--color-secondary)] p-3 mb-4 relative z-10">
-                <Calculator size={28} className="text-white" />
-              </div>
-              <h3 className="text-xl font-bold mb-3 relative z-10">{t("landing.smart_cost_calculator")}</h3>
-              <p className="text-muted-foreground relative z-10">
-                {t("landing.smart_cost_description")}
-              </p>
-            </div>
-
-            {/* Card 3: Expert Connect */}
-            <div className="group relative p-8 bg-card rounded-xl border border-border hover:border-primary/30 transition-all duration-300 hover:shadow-xl animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-[var(--color-primary)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-lg bg-gradient-to-br from-secondary to-primary p-3 mb-4 relative z-10">
-                <Users size={28} className="text-white" />
-              </div>
-              <h3 className="text-xl font-bold mb-3 relative z-10">{t("landing.expert_connect")}</h3>
-              <p className="text-muted-foreground relative z-10">
-                {t("landing.expert_connect_description")}
-              </p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -132,22 +110,15 @@ const LandingPage = () => {
       <GovtSchemes />
 
       {/* Logo Strip Section */}
-      <section className="py-16 bg-card border-t border-border">
+      <section className="py-12 sm:py-16 bg-card border-t border-border">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center text-foreground mb-12">{t("landing.aligned_initiatives")}</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-foreground mb-12">{t("landing.aligned_initiatives")}</h2>
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
-            <div className="group hover:scale-110 transition-transform duration-300">
-              <img src={digitalIndiaLogo} alt="Digital India" className="h-16 filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all" />
-            </div>
-            <div className="group hover:scale-110 transition-transform duration-300">
-              <img src={makeInIndiaLogo} alt="Make in India" className="h-16 filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all" />
-            </div>
-            <div className="group hover:scale-110 transition-transform duration-300">
-              <img src={pmKisanLogo} alt="PM-KISAN" className="h-16 filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all rounded" />
-            </div>
-            <div className="group hover:scale-110 transition-transform duration-300">
-              <img src={ministryOfAgricultureLogo} alt="Ministry of Agriculture" className="h-16 filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all" />
-            </div>
+            {[digitalIndiaLogo, makeInIndiaLogo, pmKisanLogo, ministryOfAgricultureLogo].map((logo, i) => (
+              <div key={i} className="group hover:scale-110 transition-transform duration-300">
+                <img src={logo} alt="Government Initiative Logo" className="h-12 sm:h-16 filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all rounded-md" />
+              </div>
+            ))}
           </div>
         </div>
       </section>
