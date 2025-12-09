@@ -1,42 +1,62 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
-import TopNavigationBar from './components/TopNavigationBar';
-import LandingPage from './pages/LandingPage';
-import DashboardPage from './pages/DashboardPage';
-import AboutUsPage from './pages/AboutUsPage';
-import ContactPage from './pages/ContactPage';
-import FarmDetailPage from './pages/FarmDetailPage';
-import ExpertDirectoryPage from './pages/ExpertDirectoryPage';
-import ChatbotWidget from './components/ChatbotWidget';
-import ExpertChatPage from './pages/ExpertChatPage';
-import AddFarmPage from './pages/AddFarmPage';
-import NotFoundPage from './pages/NotFoundPage';
-import FeaturesPage from './pages/FeaturesPage';
-import { useTranslation } from "react-i18next";
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import Header from './components/Header';
 import Footer from './components/Footer';
+import BotpressChat from './components/BotpressChat';
+import LandingPage from './pages/LandingPage';
+import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
+import DashboardPage from './pages/DashboardPage';
+import FarmHelpPage from './pages/FarmHelpPage';
+import CropPlannerPage from './pages/CropPlannerPage';
+import ViewFarmsPage from './pages/ViewFarmsPage';
+import ExpertsPage from './pages/ExpertsPage';
+import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
+import SettingsPage from './pages/SettingsPage';
+import './App.css';
 
-function App() {
+// Protected route wrapper
+const ProtectedRoute = ({ children }) => {
+  const token = localStorage.getItem('vriddhi_token');
+  return token ? children : <Navigate to="/login" replace />;
+};
+
+const AppContent = () => {
+  const location = useLocation();
+  const isAuthenticated = !!localStorage.getItem('vriddhi_token');
+  const noHeaderFooterRoutes = ['/login', '/signup'];
+  const showHeaderFooter = !noHeaderFooterRoutes.includes(location.pathname);
+
   return (
-    <div>
-      <TopNavigationBar />
-      <main>
+    <div className="min-h-screen bg-background flex flex-col">
+      {showHeaderFooter && <Header />}
+      <main className="flex-grow">
         <Routes>
+          {/* Public Routes */}
           <Route path="/" element={<LandingPage />} />
-          <Route path="/dashboard" element={<DashboardPage />} />
-          <Route path="/about" element={<AboutUsPage />} />
+          <Route path="/login" element={<LoginPage />} />
+          <Route path="/signup" element={<SignupPage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/add-farm" element={<AddFarmPage />} />
-          <Route path="/farm/:id" element={<FarmDetailPage />} />
-          <Route path="/experts" element={<ExpertDirectoryPage />} />
-          <Route path="/features" element={<FeaturesPage />} />
-          <Route path="/chat/expert/:id" element={<ExpertChatPage />} />
-          <Route path="*" element={<NotFoundPage />} />
+          
+          {/* Protected Routes */}
+          <Route path="/dashboard" element={<ProtectedRoute><DashboardPage /></ProtectedRoute>} />
+          <Route path="/farm-help" element={<ProtectedRoute><FarmHelpPage /></ProtectedRoute>} />
+          <Route path="/crop-planner" element={<ProtectedRoute><CropPlannerPage /></ProtectedRoute>} />
+          <Route path="/view-farms" element={<ProtectedRoute><ViewFarmsPage /></ProtectedRoute>} />
+          <Route path="/experts" element={<ProtectedRoute><ExpertsPage /></ProtectedRoute>} />
+          <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
         </Routes>
       </main>
-      <ChatbotWidget />
-      <Footer />
+      {isAuthenticated && <BotpressChat />}
+      {showHeaderFooter && <Footer />}
     </div>
   );
+};
+
+function App() {
+  return <AppContent />;
 }
 
 export default App;
